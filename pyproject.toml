@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-learning"
+version = "0.1.0"
+description = "Learning LangGraph and MCP"
+dependencies = [
+    "langgraph",
+    "mcp",
+    "fastmcp",
+    "anyio"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]

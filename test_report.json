@@ -1,0 +1,234 @@
+{
+  "summary": {
+    "relevancy": {
+      "mean_score": 0.0,
+      "std_score": 0.0,
+      "min_score": 0.0,
+      "max_score": 0.0,
+      "total_evaluations": 2,
+      "good_evaluations": 0,
+      "poor_evaluations": 2
+    },
+    "context_precision": {
+      "mean_score": 0.3,
+      "std_score": 0.0,
+      "min_score": 0.3,
+      "max_score": 0.3,
+      "total_evaluations": 2,
+      "good_evaluations": 0,
+      "poor_evaluations": 0
+    },
+    "context_recall": {
+      "mean_score": 0.0,
+      "std_score": 0.0,
+      "min_score": 0.0,
+      "max_score": 0.0,
+      "total_evaluations": 2,
+      "good_evaluations": 0,
+      "poor_evaluations": 2
+    },
+    "faithfulness": {
+      "mean_score": 0.0,
+      "std_score": 0.0,
+      "min_score": 0.0,
+      "max_score": 0.0,
+      "total_evaluations": 2,
+      "good_evaluations": 0,
+      "poor_evaluations": 2
+    },
+    "answer_similarity": {
+      "mean_score": 0.2,
+      "std_score": 0.0,
+      "min_score": 0.2,
+      "max_score": 0.2,
+      "total_evaluations": 2,
+      "good_evaluations": 0,
+      "poor_evaluations": 2
+    }
+  },
+  "metric_details": {
+    "relevancy": [
+      {
+        "score": 0.0,
+        "details": {
+          "doc_1": {
+            "overlap": 0.0,
+            "keyword_freq": 0.0,
+            "similarity": 0.0,
+            "score": 0.0
+          },
+          "doc_2": {
+            "overlap": 0.0,
+            "keyword_freq": 0.0,
+            "similarity": 0.0,
+            "score": 0.0
+          },
+          "doc_3": {
+            "overlap": 0.0,
+            "keyword_freq": 0.0,
+            "similarity": 0.0,
+            "score": 0.0
+          }
+        },
+        "explanation": "基于3个检索文档，平均相关度为0.000"
+      },
+      {
+        "score": 0.0,
+        "details": {
+          "doc_1": {
+            "overlap": 0.0,
+            "keyword_freq": 0.0,
+            "similarity": 0.0,
+            "score": 0.0
+          },
+          "doc_2": {
+            "overlap": 0.0,
+            "keyword_freq": 0.0,
+            "similarity": 0.0,
+            "score": 0.0
+          },
+          "doc_3": {
+            "overlap": 0.0,
+            "keyword_freq": 0.0,
+            "similarity": 0.0,
+            "score": 0.0
+          }
+        },
+        "explanation": "基于3个检索文档，平均相关度为0.000"
+      }
+    ],
+    "context_precision": [
+      {
+        "score": 0.3,
+        "details": {
+          "doc_1": {
+            "score": 0.3,
+            "length": 1
+          },
+          "doc_2": {
+            "score": 0.3,
+            "length": 1
+          },
+          "doc_3": {
+            "score": 0.3,
+            "length": 1
+          }
+        },
+        "explanation": "上下文精确率: 0.300（基于3个文档）"
+      },
+      {
+        "score": 0.3,
+        "details": {
+          "doc_1": {
+            "score": 0.3,
+            "length": 1
+          },
+          "doc_2": {
+            "score": 0.3,
+            "length": 1
+          },
+          "doc_3": {
+            "score": 0.3,
+            "length": 1
+          }
+        },
+        "explanation": "上下文精确率: 0.300（基于3个文档）"
+      }
+    ],
+    "context_recall": [
+      {
+        "score": 0.0,
+        "details": {
+          "gt_doc_1": {
+            "coverage": 0,
+            "best_match_doc": null
+          }
+        },
+        "explanation": "上下文召回率: 0.000（覆盖了0/1个真实文档）"
+      },
+      {
+        "score": 0.0,
+        "details": {
+          "gt_doc_1": {
+            "coverage": 0,
+            "best_match_doc": null
+          }
+        },
+        "explanation": "上下文召回率: 0.000（覆盖了0/1个真实文档）"
+      }
+    ],
+    "faithfulness": [
+      {
+        "score": 0.0,
+        "details": {
+          "total_claims": 1,
+          "supported_claims": 0,
+          "claim_details": {
+            "claim_1": {
+              "claim": "人工智能是计算机科学的一个分支，致力于创建能够模拟人类智能的系统，包括学习、推理和解决问题的能力。",
+              "supported": false,
+              "support_score": 0.25,
+              "support_details": {
+                "doc_index": 0,
+                "score": 0.25,
+                "evidence": "人工智能是计算机科学的一个分支，旨在创建能够执行通常需要人类智能的任务的系统。"
+              }
+            }
+          }
+        },
+        "explanation": "忠实度: 0.000（0/1个声明有支持）"
+      },
+      {
+        "score": 0.0,
+        "details": {
+          "total_claims": 1,
+          "supported_claims": 0,
+          "claim_details": {
+            "claim_1": {
+              "claim": "Python是一种高级编程语言，语法简洁，支持多种编程范式，拥有丰富的库生态系统。",
+              "supported": false,
+              "support_score": 0.25,
+              "support_details": {
+                "doc_index": 0,
+                "score": 0.25,
+                "evidence": "Python是一种高级编程语言，以其简洁的语法而闻名。"
+              }
+            }
+          }
+        },
+        "explanation": "忠实度: 0.000（0/1个声明有支持）"
+      }
+    ],
+    "answer_similarity": [
+      {
+        "score": 0.2,
+        "details": {
+          "word_overlap": 0.0,
+          "semantic_similarity": 0.0,
+          "structure_similarity": 1.0,
+          "gen_answer_length": 1,
+          "ref_answer_length": 1
+        },
+        "explanation": "答案相似度: 0.200（词汇重叠:0.000, 语义:0.000, 结构:1.000）"
+      },
+      {
+        "score": 0.2,
+        "details": {
+          "word_overlap": 0.0,
+          "semantic_similarity": 0.0,
+          "structure_similarity": 1.0,
+          "gen_answer_length": 1,
+          "ref_answer_length": 1
+        },
+        "explanation": "答案相似度: 0.200（词汇重叠:0.000, 语义:0.000, 结构:1.000）"
+      }
+    ]
+  },
+  "recommendations": [
+    "检索相关度较低，建议改进检索算法或增加相关文档",
+    "上下文精确率不高，建议优化文档排序和过滤机制",
+    "上下文召回率较低，建议扩大检索范围或改进检索策略",
+    "生成回答的忠实度不足，建议改进生成模型或加强对检索内容的约束",
+    "答案相似度较低，建议优化生成策略或改进参考回答质量"
+  ]
+}
